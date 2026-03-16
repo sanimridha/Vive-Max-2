@@ -1,0 +1,7 @@
+import DynamicTitleWithRightInfoIconNavOption from './DynamicTitleWithRightInfoIconNavOption'
+import DynamicTitleNavigationOption from './DynamicTitleNavigationOption'
+
+const LearnImpactDetailListNavigationOption = DynamicTitleWithRightInfoIconNavOption()
+const RatingDetailScreenNavigationOption = DynamicTitleNavigationOption()
+
+export { LearnImpactDetailListNavigationOption, RatingDetailScreenNavigationOption }
